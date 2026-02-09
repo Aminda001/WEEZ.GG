@@ -11,6 +11,11 @@
 
 </head>
 <body>
+
+<button class="mobile-menu-btn" onclick="toggleSidebar()">
+<i class="fas fa-bars"></i>
+</button>
+
   <!-- Background Image -->
   <div class="background-image"></div>
   <div class="background-overlay"></div>
@@ -143,9 +148,6 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script>
     // ===== Supabase (Free PostgreSQL DB) =====
-    // 1) Create a Supabase project
-    // 2) Paste your Project URL + anon key here
-    // If you leave these blank, the app will continue using localStorage only.
     window.SUPABASE_URL = "https://yvfulprtiwkfppxlgivt.supabase.co";
     window.SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inl2ZnVscHJ0aXdrZnBweGxnaXZ0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzA1NTUwNzcsImV4cCI6MjA4NjEzMTA3N30.VfguCX1NMv5ttZdwiNAALsUxNY297eaofJrSXWWjFpw";
   </script>
