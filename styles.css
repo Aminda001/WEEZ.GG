@@ -1305,3 +1305,73 @@ code {
     gap:25px;
 }
 
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+
+  .sidebar {
+    position: fixed;
+    left: -280px;
+    top: 0;
+    height: 100%;
+    transition: 0.3s;
+    z-index: 2000;
+  }
+
+  .sidebar.active {
+    left: 0;
+  }
+
+  .main-content {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .grid,
+  .grid-3,
+  .account-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .table-container {
+    overflow-x: auto;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .btn,
+  .btn-primary {
+    width: 100%;
+  }
+}
+
+.mobile-menu-btn{
+  position:fixed;
+  top:15px;
+  left:15px;
+  z-index:3000;
+  background:#084c9f;
+  color:#fff;
+  border:none;
+  padding:10px 14px;
+  border-radius:10px;
+  font-size:18px;
+  display:none;
+}
+
+@media (max-width:992px){
+  .mobile-menu-btn{
+    display:block;
+  }
+}
+
